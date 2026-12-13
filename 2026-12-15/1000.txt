@@ -1,0 +1,21 @@
+SEBI study ke mutabik, intraday trading karne wale har 10 mein se 7 log nuksaan mein the! 😮
+
+✅ Pichhle episode ka jawab: B, stop loss hit hua toh share apne aap bik jaata hai!
+
+📌 Basic Stock Market · Episode 11
+
+📦 Delivery: share khareedo, agle trading din (T+1) demat mein aa jaata hai. Hafton, mahino ya saalon tak rakh sakte ho.
+⏱️ Intraday: usi din khareedna, usi din bechna. Market band hone se pehle nahi becha, toh broker khud bech dega (auto square-off).
+⚠️ Intraday mein faisle minuton mein lene padte hain, aur aksar udhaar (margin) bhi milta hai. Isliye risk zyada.
+
+🚦 Circuit limit: har share ki ek din mein upar-neeche jaane ki limit. 2%, 5%, 10% ya 20%. Limit par pahuncha toh usse aage us din trade nahi = upper/lower circuit.
+💡 F&O wale bade shares par fixed circuit limit nahi hoti.
+
+❓ Sawaal: share kal ₹100 par band hua, circuit 5%. Aaj zyada se zyada kahan tak? A) ₹105 ya B) ₹120. Jawab comment karo 👇
+
+⏭️ Next episode: Margin trading aur short selling.
+🔔 Follow Stock Syntax so you don't miss the series. Save this for later 📌
+
+Data: SEBI study (July 2024), FY 2022-23. Prices are examples. For education only, not investment advice.
+
+#stockmarket #investing #stockmarketindia #intradaytrading #stocksyntax

@@ -1,0 +1,23 @@
+Share girta hi gaya aur aap sochte rahe "kal wapas aayega"? 📉 Iska ilaaj hai: Stop Loss.
+
+✅ Pichhle episode ka jawab: B, Limit order!
+
+📌 Basic Stock Market · Episode 10
+
+🛑 Example: ₹100 par khareeda, ₹95 par stop loss (trigger price). Share ₹95 aaya toh apne aap SELL order lag jaata hai. Nuksaan lagbhag ₹5 par ruk gaya.
+
+2️⃣ Stop loss ke do type:
+🔵 SL = trigger + aapka limit price
+🔴 SL-M = sirf trigger, phir market price par (har broker par nahi milta, check karo)
+
+⚠️ Risk: share raat mein gir kar seedha ₹90 par khule, toh SL-M ₹90 par bik sakta hai, aur SL ka order shayad bike hi nahi. Stop loss nuksaan kam karta hai, zero nahi.
+💡 Zyada tar stop loss sirf usi din ke liye hota hai. Lambe samay ke liye apne broker par GTT order dekho.
+
+❓ Sawaal: ₹100 par khareeda, stop loss ₹95. Share ₹95 aaya toh? A) Kuch nahi ya B) Apne aap bik jaayega. Jawab comment karo 👇
+
+⏭️ Next episode: Delivery vs Intraday aur circuit limits.
+🔔 Follow Stock Syntax so you don't miss the series. Save this for later 📌
+
+Prices are examples. For education only, not investment advice.
+
+#stockmarket #investing #stockmarketindia #stoploss #stocksyntax
