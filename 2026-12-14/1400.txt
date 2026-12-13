@@ -1,0 +1,25 @@
+Screen par ₹100 dikha, order lagaya aur mila ₹101 mein? 🤔 Kyun?
+
+✅ Pichhle episode ka jawab: B, Tuesday! (T+1 settlement)
+
+📌 Basic Stock Market · Episode 9
+
+🥕 Sabzi mandi socho:
+🟢 Bid = kharidaar ka price (₹99)
+🔴 Ask = bechne wale ka price (₹101)
+↔️ Spread = dono ke beech ka farq (₹2)
+📺 Screen ka ₹100 = Last Traded Price, yaani pichhla sauda
+
+⚡ Market order: best available price par turant. Buy karoge toh ask price milega, isliye ₹101.
+🎯 Limit order: price aap tay karte ho. Order tabhi poora hoga jab us price ya usse behtar mein mile. Lekin ho sakta hai poora hi na ho.
+
+💡 Zyada trade hone wale shares mein spread chhota, kam trade wale shares mein bada. Wahan limit order zyada safe.
+
+❓ Sawaal: price par poora control chahiye, toh kaunsa order? A) Market order ya B) Limit order. Jawab comment karo 👇 Sahi jawab agle episode mein!
+
+⏭️ Next episode: Stop loss order.
+🔔 Follow Stock Syntax so you don't miss the series. Save this for later 📌
+
+Prices are examples. For education only, not investment advice.
+
+#stockmarket #investing #stockmarketindia #trading #stocksyntax
