@@ -1,0 +1,25 @@
+₹200 ka share, aur company har share par kamati hai ₹10. Matlab ₹1 ki kamai ke liye aap de rahe ho ₹20! 🤯
+
+📌 Basic Stock Market · Episode 21
+
+1️⃣ EPS (Earnings Per Share) 🍕 = Net profit ÷ Kul shares
+Profit ₹10 crore, shares 1 crore → EPS ₹10
+⚠️ Buyback se shares kam hon toh EPS badh jaata hai, bhale profit na badhe.
+
+2️⃣ P/E ratio 🧮 = Share price ÷ EPS
+₹200 ÷ ₹10 = 20 → ₹1 ki kamai ke liye ₹20
+🚀 Ooncha P/E = log aage tez growth ki ummeed kar rahe hain.
+
+3️⃣ Zaroori rule 📏 P/E hamesha ek hi industry mein compare karo. Bank ko IT se compare karna = aam ko samose se 🥭🥟
+⚠️ Kam P/E hamesha sasta nahi. Kabhi business hi kamzor hota hai.
+
+💡 Formula: EPS = Profit ÷ Shares · P/E = Price ÷ EPS
+
+❓ Price ₹300, EPS ₹15. P/E kitna? A) 20 ya B) 45. Comment karo 👇
+
+⏭️ Next episode: P/B, ROE aur ROCE 📊
+🔔 Follow Stock Syntax so you don't miss the series.
+
+Numbers are an example. For education only, not investment advice.
+
+#stockmarket #investing #stockmarketindia #peratio #stocksyntax

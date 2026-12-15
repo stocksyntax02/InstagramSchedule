@@ -1,0 +1,24 @@
+Chai ki dukaan ne ₹1 lakh ki chai bechi ☕ Par profit sirf ₹15,000? Baaki paisa gaya kahan? 🤔
+
+📌 Basic Stock Market · Episode 18
+
+Profit & Loss statement, upar se neeche 5 steps mein:
+1️⃣ Revenue 💵 Kul bikri = ₹1,00,000 (top line)
+2️⃣ Expenses 🥛 Doodh, cheeni, staff, kiraya = ₹70,000 → bache ₹30,000 (operating profit)
+3️⃣ Depreciation 🛵 Gas stove aur bartanon ki ghisai = ₹5,000
+4️⃣ Interest 🏦 Loan ka byaaj = ₹5,000 → bache ₹20,000 (profit before tax)
+5️⃣ Tax 🏛️ ₹5,000 → bache ₹15,000 = NET PROFIT (bottom line) ✅
+
+⚠️ Trap: zameen bech kar profit badha, toh woh roz ki kamai nahi hai.
+💡 Formula: Bikri − kharche − ghisai − byaaj − tax = Net profit
+📅 Listed companies har quarter ke baad 45–60 din ke andar result batati hain.
+
+❓ Net profit ko aur kya kehte hain? A) Top line ya B) Bottom line. Comment karo 👇
+
+⏭️ Next episode: Balance sheet ⚖️
+📤 Ye reel us dost ko bhejo jo bikri ko hi profit samajhta hai.
+🔔 Follow Stock Syntax so you don't miss the series.
+
+Chai-shop numbers are an example. Results timeline: SEBI LODR Reg. 33. For education only, not investment advice.
+
+#stockmarket #investing #stockmarketindia #profitandloss #stocksyntax
