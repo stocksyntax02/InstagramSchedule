@@ -1,0 +1,20 @@
+Company achhi mil gayi... par khareedein kab? Aaj, ya agle mahine? ⏳
+
+📌 Basic Stock Market · Episode 28
+
+📈 Technical analysis = share ke price ka chart dekhkar logon ka mood padhna
+🔍 Fundamental batata hai KYA khareedna hai, technical batata hai KAB
+📉 Line chart: har din ka bas closing price, ek line se joda. Simple, par adhoora
+📊 Bar chart: har din ke 4 price: open, high, low, close
+🕯️ Candlestick: wahi 4 price, rang ke saath. Green = din upar band, Red = neeche
+⏱️ Timeframe: ek candle 5 minute, 1 din ya 1 hafte ki ho sakti hai. Jaise cricket mein ek over, poora match, ya poori series
+💡 Rule: lambe samay ke investor daily ya weekly chart dekho. Chhote timeframe par shor zyada hota hai.
+
+❓ Aap kaunsa chart dekhte ho? Line ya candle? Comment karo 👇
+
+⏭️ Next episode: Candlestick basics, ek candle mein poore din ki kahani
+🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+
+Source: NSE / broker investor-education material on chart types. For education only, not investment advice.
+
+#stockmarket #trading #stockmarketindia #technicalanalysis #stocksyntax

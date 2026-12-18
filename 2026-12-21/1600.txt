@@ -1,0 +1,20 @@
+Ye chhoti si mombatti poore din ki kahani bata deti hai. Kaise? 🕯️
+
+📌 Basic Stock Market · Episode 29
+
+🔢 Har candle mein 4 price: Open (pehla sauda), Close (aakhri sauda), High (sabse ooncha), Low (sabse neecha)
+🟩 Body = open se close tak. Close upar? Green, khareedne wale jeete
+🟥 Close neeche? Red, bechne wale jeete
+📏 Wick (shadow) = price din mein kahan tak gaya, par tik nahi paaya
+🧮 Example: ₹100 par khula, ₹110 tak gaya, ₹95 tak gira, ₹105 par band. Body 100 se 105 green, wick upar 110, neeche 95
+🪢 Lambi body = ek taraf ka zor. Chhoti body = rassakashi, koi nahi jeeta
+💡 Rule: pehle rang dekho, phir body, phir wick.
+
+❓ Aaj Nifty ki candle green thi ya red? Comment karo 👇
+
+⏭️ Next episode: Single-candle patterns: Doji, Hammer, Shooting Star
+🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+
+Source: NSE / broker investor-education material on candlestick charts. Numbers are an example. For education only, not investment advice.
+
+#stockmarket #trading #stockmarketindia #candlestick #stocksyntax
