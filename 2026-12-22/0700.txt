@@ -1,0 +1,20 @@
+Candlestick patterns kitne sahi hote hain? Bullish Engulfing 100 mein 37 baar fail! 👇
+
+📌 Basic Stock Market · Episode 31
+
+Ek purani US study ne 103 candlestick patterns test kiye. Do mashhoor patterns ka result:
+
+🟢 Bullish Engulfing pattern: girte bazaar mein chhoti red candle, phir badi green candle jo red ki body poori dhak de. 100 mein 63 baar palta
+🌅 Morning Star pattern: badi red, phir chhoti candle (brake!), phir badi green. 100 mein 78 baar palta
+🌆 Evening Star: iska ulta, chadhai ke baad
+⚠️ Catch: 78 bhi matlab 22 baar fail. Aur "palta" ka matlab profit nahi hota
+
+Candlestick chart padhna seekh rahe ho? Yaad rakho: pattern ishaara hai, guarantee nahi.
+
+📤 Ye us dost ko bhejo jo ek green candle dekhkar share kharid leta hai.
+⏭️ Next episode: Support and Resistance
+🔔 Share market basics roz aasaan Hindi mein: Follow Stock Syntax
+
+Source: Thomas Bulkowski, ThePatternSite (US stocks ka data, India ka nahi). Charts example hain. Educational content, not investment advice.
+
+#candlestickpatterns #technicalanalysis #stockmarketindia #sharemarketbasics #stocksyntax
