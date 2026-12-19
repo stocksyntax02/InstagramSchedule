@@ -1,21 +1,22 @@
-Breakout kya hota hai, aur fake breakout se kaise samjhein? Zyada volume ka sach 👇
+Breakout kya hota hai? Trend, trendline aur volume bhi, bilkul aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 33
 
-🪜 Trend = seedhi. Uptrend: har top aur har bottom pehle se ooncha. Downtrend: ulta
-📏 Trendline = seedhi ki railing. Uptrend mein bottoms ko jodo
-🚀 Breakout = price, trendline ya resistance todkar bahar nikle
+🛣️ Trend = share ka rasta. Upar ja raha hai, ya neeche.
+📏 Trendline = us raste par kheenchi hui ek seedhi line.
+🧱 Breakout = share baar-baar ek hi daam par ruk raha tha, jaise saamne deewar ho. Phir ek din wo deewar todkar upar nikal gaya.
+👥 Volume = us din kitne share kharide aur beche gaye. Yaani kitni bheed thi.
 
-🤯 Sab kehte hain "volume zyada, toh breakout pakka". Par ek US study mein upar ke breakouts ke baad price wapas breakout level par lauta:
-• Kam volume: 100 mein 18 baar
-• Zyada volume: 100 mein 57 baar
+Log bolte hain, "bheed zyada, toh breakout pakka". Par ek study mein ulta dikha. Deewar todne ke baad daam wapas wahin aaya:
+• Bheed kam: 100 mein 18 baar
+• Bheed zyada: 100 mein 57 baar
 
-Wapas lautna hamesha fail hona nahi hota, par breakout trading mein jaldbaazi ka risk yahin dikhta hai. Breakout shuruaat hai, saboot nahi.
+Yaani deewar tootna bas shuruaat hai. Dekho ki daam upar tikta hai ya nahi.
 
 📤 Ye us dost ko bhejo jo breakout dekhte hi kood jaata hai.
-⏭️ Next episode: Chart Patterns (Head and Shoulders, Double Top)
-🔔 Stock market basics aasaan Hindi mein: Follow Stock Syntax
+⏭️ Next episode: Chart Patterns
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
 
-Source: Thomas Bulkowski, ThePatternSite volume study (US stocks ka data, India ka nahi). Charts example hain. Educational content, not investment advice.
+Source: Thomas Bulkowski, ThePatternSite (US ke shares ka data, India ka nahi). Charts sirf example hain. Educational content, not investment advice.
 
 #breakouttrading #trendline #stockmarketindia #sharemarketbasics #stocksyntax

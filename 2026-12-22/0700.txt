@@ -1,20 +1,21 @@
-Candlestick patterns kitne sahi hote hain? Bullish Engulfing 100 mein 37 baar fail! 👇
+Candlestick pattern kya hota hai, aur kitni baar sahi nikalta hai? Bilkul aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 31
 
-Ek purani US study ne 103 candlestick patterns test kiye. Do mashhoor patterns ka result:
+🕯️ 1 candle = share ka 1 din
+🟢 Green candle = us din daam badha
+🔴 Red candle = us din daam gira
 
-🟢 Bullish Engulfing pattern: girte bazaar mein chhoti red candle, phir badi green candle jo red ki body poori dhak de. 100 mein 63 baar palta
-🌅 Morning Star pattern: badi red, phir chhoti candle (brake!), phir badi green. 100 mein 78 baar palta
-🌆 Evening Star: iska ulta, chadhai ke baad
-⚠️ Catch: 78 bhi matlab 22 baar fail. Aur "palta" ka matlab profit nahi hota
+Do mashhoor ishaare, jab share gir raha ho:
+1️⃣ Bullish Engulfing: chhoti red, agle din itni badi green ki red uske peeche chhup jaaye. Matlab ab kharidne wale zyada hain. 100 mein 63 baar daam upar muda.
+2️⃣ Morning Star: pehle din badi red, doosre din chhoti candle, teesre din badi green. 100 mein 78 baar daam upar muda.
 
-Candlestick chart padhna seekh rahe ho? Yaad rakho: pattern ishaara hai, guarantee nahi.
+⚠️ Yaani pehla 37 baar aur doosra 22 baar galat nikla. Aur daam upar mudne ka matlab pakka munafa nahi hota.
 
 📤 Ye us dost ko bhejo jo ek green candle dekhkar share kharid leta hai.
 ⏭️ Next episode: Support and Resistance
-🔔 Share market basics roz aasaan Hindi mein: Follow Stock Syntax
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
 
-Source: Thomas Bulkowski, ThePatternSite (US stocks ka data, India ka nahi). Charts example hain. Educational content, not investment advice.
+Source: Thomas Bulkowski, ThePatternSite (US ke shares ka data, India ka nahi). Charts sirf example hain. Educational content, not investment advice.
 
 #candlestickpatterns #technicalanalysis #stockmarketindia #sharemarketbasics #stocksyntax
