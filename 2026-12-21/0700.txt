@@ -1,20 +1,23 @@
-Company achhi mil gayi... par khareedein kab? Aaj, ya agle mahine? ⏳
+Technical analysis kya hota hai, aur share ka chart kaise padhein? 1 minute mein, aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 28
 
-📈 Technical analysis = share ke price ka chart dekhkar logon ka mood padhna
-🔍 Fundamental batata hai KYA khareedna hai, technical batata hai KAB
-📉 Line chart: har din ka bas closing price, ek line se joda. Simple, par adhoora
-📊 Bar chart: har din ke 4 price: open, high, low, close
-🕯️ Candlestick: wahi 4 price, rang ke saath. Green = din upar band, Red = neeche
-⏱️ Timeframe: ek candle 5 minute, 1 din ya 1 hafte ki ho sakti hai. Jaise cricket mein ek over, poora match, ya poori series
-💡 Rule: lambe samay ke investor daily ya weekly chart dekho. Chhote timeframe par shor zyada hota hai.
+📷 Chart = share ke daam ki photo
+🔍 Technical analysis = chart dekhkar daam ko samajhna
 
-❓ Aap kaunsa chart dekhte ho? Line ya candle? Comment karo 👇
+Maan lo, ek din: subah ₹100, sabse upar ₹110, sabse neeche ₹95, shaam ko ₹105.
+📉 Line chart: sirf shaam ka daam (₹105)
+📊 Bar chart: ek dandi mein chaaron daam
+🕯️ Candle chart: wahi chaar daam, par rang ke saath. Green = daam badha, Red = daam gira
 
-⏭️ Next episode: Candlestick basics, ek candle mein poore din ki kahani
-🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+⏱️ Timeframe = ek candle kitne samay ki hai: 5 minute, 1 din ya 1 hafta.
 
-Source: NSE / broker investor-education material on chart types. For education only, not investment advice.
+⚠️ Chart batata hai ab tak kya hua. Kal kya hoga, ye pakka nahi batata.
 
-#stockmarket #trading #stockmarketindia #technicalanalysis #stocksyntax
+📤 Ye us dost ko bhejo jo chart dekhte hi darr jaata hai.
+⏭️ Next episode: Ek candle mein poore din ki kahani
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Numbers aur charts sirf example hain. Educational content, not investment advice.
+
+#technicalanalysis #candlestickchart #stockmarketindia #sharemarketbasics #stocksyntax

@@ -1,20 +1,21 @@
-Ye chhoti si mombatti poore din ki kahani bata deti hai. Kaise? 🕯️
+Candlestick kya hota hai? Ek candle poore din ki kahani kaise batati hai? Aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 29
 
-🔢 Har candle mein 4 price: Open (pehla sauda), Close (aakhri sauda), High (sabse ooncha), Low (sabse neecha)
-🟩 Body = open se close tak. Close upar? Green, khareedne wale jeete
-🟥 Close neeche? Red, bechne wale jeete
-📏 Wick (shadow) = price din mein kahan tak gaya, par tik nahi paaya
-🧮 Example: ₹100 par khula, ₹110 tak gaya, ₹95 tak gira, ₹105 par band. Body 100 se 105 green, wick upar 110, neeche 95
-🪢 Lambi body = ek taraf ka zor. Chhoti body = rassakashi, koi nahi jeeta
-💡 Rule: pehle rang dekho, phir body, phir wick.
+🛗 Socho, share ka daam ek lift hai: subah ₹100, upar ₹110 tak, neeche ₹95 tak, shaam ko ₹105 par ruki.
 
-❓ Aaj Nifty ki candle green thi ya red? Comment karo 👇
+🟩 Mota dabba (body) = subah ke daam se shaam ke daam tak
+📏 Patli lakeer (wick) = din mein daam sabse upar aur sabse neeche kahan tak gaya
+🟢 Shaam ka daam subah se upar = green candle
+🔴 Shaam ka daam subah se neeche = red candle
 
-⏭️ Next episode: Single-candle patterns: Doji, Hammer, Shooting Star
-🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+👉 Dabba lamba = daam bahut badla. Dabba chhota = daam lagbhag wahin raha.
+👉 Lakeer lambi = daam wahan tak gaya, par tika nahi.
 
-Source: NSE / broker investor-education material on candlestick charts. Numbers are an example. For education only, not investment advice.
+📤 Ye us dost ko bhejo jo sirf candle ka rang dekhta hai.
+⏭️ Next episode: Doji, Hammer aur Shooting Star
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
 
-#stockmarket #trading #stockmarketindia #candlestick #stocksyntax
+Numbers sirf example hain. Educational content, not investment advice.
+
+#candlestick #candlestickchart #stockmarketindia #sharemarketbasics #stocksyntax

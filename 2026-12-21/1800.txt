@@ -1,17 +1,19 @@
-Ek akeli candle kabhi-kabhi trend palatne ka ishaara deti hai. Ye 3 yaad kar lo 👇
+Doji, Hammer aur Shooting Star candle kya hoti hain? 3 candlestick patterns, aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 30
 
-➕ Doji: open aur close lagbhag barabar. Khareedne aur bechne wale barabar, bazaar confused. Jaise chauraahe par khada aadmi, kidhar jaaun?
-🔨 Hammer: chhoti body, neeche lambi wick. Girte bazaar ke baad banti hai: sellers ne price giraaya, buyers ne waapas kheench liya. Giravat thak rahi hai
-🌠 Shooting Star: ulta hammer, upar lambi wick. Chadhte bazaar ke baad: price upar gaya par tik nahi paaya. Tezi thak rahi hai
-⚠️ Ek candle bas ishaara hai, guarantee nahi. Agli candle confirm kare, tabhi bharosa karo, aur trend bhi dekho.
+Pehle yaad karo: mota dabba = subah aur shaam ke daam ka fark. Patli lakeer = daam din mein kahan tak gaya.
 
-❓ Lambi neeche wick, girte bazaar mein... ye kaunsi candle hai? Comment karo 👇
+➕ Doji: dabba bas ek lakeer jaisa. Subah aur shaam ka daam lagbhag barabar. Jaise rassi kheenchne ke khel mein dono teams barabar.
+🔨 Hammer (hathauda): daam kai din se gir raha tha. Aaj aur neeche gaya, par shaam tak wapas upar. Yaani kharidne wale laut aaye.
+🌠 Shooting Star (tootta tara): daam kai din se badh raha tha. Aaj aur upar gaya, par shaam tak wapas neeche. Yaani bechne wale aa gaye.
 
-⏭️ Next episode: Multi-candle patterns: Engulfing, Morning Star, Evening Star
-🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+⚠️ Ek candle galat bhi ho sakti hai. Agle din ka daam bhi dekho.
 
-Source: NSE / broker investor-education material on candlestick patterns. For education only, not investment advice.
+📤 Ye us dost ko bhejo jo ek candle dekhkar bolta hai, "ab toh pakka badhega!"
+⏭️ Next episode: Candlestick pattern kitni baar sahi nikalta hai?
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
 
-#stockmarket #trading #stockmarketindia #candlestickpatterns #stocksyntax
+Charts sirf example hain. Educational content, not investment advice.
+
+#candlestickpatterns #hammercandlestick #stockmarketindia #sharemarketbasics #stocksyntax
