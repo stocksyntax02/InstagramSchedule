@@ -1,21 +1,24 @@
-RBI ne bas ek rate badhaaya... aur aapki car ki EMI badh gayi. Share market bhi yahi dekhta hai. 📈
+Repo rate kya hota hai, aur isse aapki EMI aur share market par kya asar padta hai? Aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 27
 
-Company achhi, phir bhi share nahi chal raha? Shaayad galti sector ki hai.
-🏭 Sector = ek jaise business ka group: banks, auto, FMCG (sabun, biscuit wali companies)
-🌊 Achhi company, kamzor sector mein = achha tairaak, ulti dhaara mein
-Sector ko chalati hai economy. Uske 3 number 👇
-📊 GDP = desh mein ek saal mein bana kul saamaan aur services. GDP tez, toh log zyada khareedte hain.
-🥟 Inflation = mehengaai. ₹10 ka samosa ₹12 ka. Raw material mehenga, toh profit dabta hai. Par jo company daam badhaaye aur log phir bhi khareedein, wo bach jaati hai.
-🏦 Interest rate: RBI ka repo rate badha, toh loan mehenga. Sabse zyada asar auto aur real estate par, kyunki car aur ghar zyaadatar EMI par bikte hain.
-💡 Rule: pehle economy, phir sector, phir company.
+💸 EMI = loan ki har mahine ki kisht
+🏛️ RBI = saare banks ka bank
+📈 Repo rate = jis byaaj par bank RBI se udhaar lete hain
 
-❓ Repo rate badhe, toh pehle kis sector par asar? Auto ya FMCG? Comment karo 👇
+Repo rate badha → bank ka kharcha badha → aapka loan bhi mehnga (khaaskar ghar ka loan, jiska rate badalta rehta hai).
 
-⏭️ Next episode: Technical analysis kya hai, chart types aur timeframes
-🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+Ab share market:
+🚗 Loan mehnga, toh log car aur ghar kam kharidte hain. Un companies ki bikri ghat sakti hai.
+🧼 Sabun aur biscuit? Wo toh log phir bhi kharidte hain.
 
-Source: RBI (repo rate), MoSPI (GDP, inflation). Numbers are an example. For education only, not investment advice.
+🏭 Sector = ek jaisa kaam karne wali companies ka group. Khabar ek, par har sector par asar alag.
+👉 Pehle desh ka haal, phir sector, phir company.
 
-#stockmarket #investing #stockmarketindia #economy #stocksyntax
+📤 Ye us dost ko bhejo jo sirf company ka naam dekhkar share kharidta hai.
+⏭️ Next episode: Chart padhna seekho
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: RBI (repo rate). Educational content, not investment advice.
+
+#reporate #sectoranalysis #stockmarketindia #sharemarketbasics #stocksyntax

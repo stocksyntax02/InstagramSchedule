@@ -1,19 +1,20 @@
-₹500 ka share ab ₹100 mein. Sasta laga? Ruko, sasta dikhna aur sasta hona alag hai. 🤔
+Intrinsic value kya hota hai? ₹500 ka share ₹100 mein mile, toh kya wo sach mein sasta hai? Aasaan bhasha mein 👇
 
 📌 Basic Stock Market · Episode 25
 
-💰 Price = jo aap dete ho. Value = company asal mein kitne ki hai.
-📈 Intrinsic value = company ki kamaai se nikli asli keemat
-🛟 Asli keemat ₹100, mil raha ₹70 → ₹30 ka cushion. Andaaza thoda galat hua, tab bhi safe = margin of safety
-⚠️ Par agar dhandha hi doob raha hai, toh kal ye ₹50 bhi ho sakta hai
-🏰 Moat = kile ke chaaron or paani ki khaai, taaki dushman andar na aa sake. Business mein moat = aisi khaasiyat jo koi copy na kar sake. Chai koi bhi bech le, daadi ke achaar ka taste koi copy nahi kar sakta.
-💡 Rule: sasta nahi, value se neeche milta, moat wala business dhoondho.
+📱 Purana phone ₹100 mein, par chalta hi nahi. Toh ₹100 bhi mehnga hai.
 
-❓ Kabhi sirf sasta dekhkar share khareeda hai? Comment mein likho: YES ya NO 👇
+💰 Share ke do daam:
+• Ek, jo aap de rahe ho
+• Doosra, company asal mein kitne ki hai. Isi ka naam hai intrinsic value. Ye company ki kamaai dekhkar lagaya gaya ek andaaza hai.
 
-⏭️ Next episode: Management quality aur promoter holding
-🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+🛟 Asli daam ₹100, share mila ₹70 mein = ₹30 ki chhoot. Andaaza thoda galat hua, toh bhi nuksaan ka darr kam. Iska naam hai margin of safety.
+🏰 Moat = company ki aisi khaas baat jo koi copy na kar sake. Jaise daadi ke achaar ka swaad.
 
-Numbers are an example. For education only, not investment advice.
+📤 Ye us dost ko bhejo jo har sasti cheez dekhkar kood jaata hai.
+⏭️ Next episode: Company ke maalik ko kaise check karein
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
 
-#stockmarket #investing #stockmarketindia #intrinsicvalue #stocksyntax
+Numbers sirf example hain. Educational content, not investment advice.
+
+#intrinsicvalue #marginofsafety #stockmarketindia #sharemarketbasics #stocksyntax

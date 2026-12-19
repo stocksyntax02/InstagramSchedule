@@ -1,20 +1,22 @@
-Company ka maalik apne hi shares girvi rakh de... toh aapka paisa kitna safe hai? 🔒
+Promoter holding aur pledging kya hota hai? Company ka maalik share girvi rakhe, toh khatra kya hai? 👇
 
 📌 Basic Stock Market · Episode 26
 
-Paisa lagane se pehle, maalik ki 3 cheezein dekho 👇
-👤 Promoter holding = company ke maalik ke paas kitne shares hain. Jaise dhabe wala khud apna khana khaaye, toh bharosa hota hai. Maalik lagaataar bech raha hai? Toh poochho, kyun?
-🔒 Pledging = shares girvi rakhkar loan, jaise gold loan mein sona. Price gira, toh lender shares bech deta hai, aur price aur girta hai.
-🧮 Example: promoter ke 60% shares, aadhe girvi = poori company ke 30% shares khatre mein
-📋 Management quality = jo bola, wo kiya ya nahi. Pichhle saal ke vaade, is saal ke nateejon se milao.
-🔎 Sab kuch shareholding pattern mein milta hai: har 3 mahine, NSE aur BSE ki site par, free.
-💡 Rule: maalik ka paisa laga ho, pledge kam ho, vaade poore hon.
+👤 Promoter = company ka maalik
+📊 Promoter holding = company ke kitne share maalik ke paas hain. Jaise, 100 mein se 60.
+🍛 Dhabe ka maalik khud wahin khaana khaaye, toh bharosa badhta hai. Par maalik apne share bechta hi jaaye, toh poochho, kyun?
 
-❓ Aapke share mein promoter ka pledge kitna hai, pata hai? Comment mein likho: YES ya NO 👇
+🔒 Pledging = share girvi rakhkar loan lena, jaise log sona dekar loan lete hain.
+⚠️ Share ka daam gira, toh loan dene wala wo share bech sakta hai. Bahut saare share ek saath bike, toh daam aur gir sakta hai.
 
-⏭️ Next episode: Sector analysis aur economy (GDP, inflation, interest rate)
-🔔 Aisi aasaan baaton ke liye Follow Stock Syntax.
+🔎 Kahan dekhein? NSE aur BSE ki website par "shareholding pattern", har 3 mahine mein, free. Bas 2 cheezein:
+1️⃣ Maalik ke paas kitne share hain
+2️⃣ Unmein se kitne girvi hain
 
-Source: SEBI LODR (shareholding pattern), SEBI SAST (pledge disclosures). Numbers are an example. For education only, not investment advice.
+📤 Ye us dost ko bhejo jo maalik ko jaane bina share kharid leta hai.
+⏭️ Next episode: RBI ka rate aur aapka share
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
 
-#stockmarket #investing #stockmarketindia #promoterholding #stocksyntax
+Source: SEBI ke shareholding pattern aur pledge batane ke rules. Numbers sirf example hain. Educational content, not investment advice.
+
+#promoterholding #sharepledging #stockmarketindia #sharemarketbasics #stocksyntax
