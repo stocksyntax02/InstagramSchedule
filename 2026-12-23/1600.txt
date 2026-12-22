@@ -1,0 +1,23 @@
+Volume analysis kya hota hai? Share market mein volume aur delivery, bilkul aasaan bhasha mein 👇
+
+📌 Basic Stock Market · Episode 35
+
+👥 Volume = ek din mein kitne share bike. Yaani dukaan par kitni bheed thi.
+
+4 haalat:
+✅ Daam upar, bheed zyada = bahut log kharidna chahte hain. Mazboot.
+⚠️ Daam upar, bheed kam = gine-chune logon ne chadhaya. Kamzor.
+😟 Daam neeche, bheed zyada = log ghabrakar bech rahe hain.
+🤔 Bheed bahut, par daam wahin = koi bada bechne wala har kharidaar ko share thama raha hai.
+
+🏠 Kam log jaante hain: har bika share ghar nahi jaata. Kai log subah kharidkar shaam ko bech dete hain. Jo share sach mein demat khaate mein gaya, use delivery kehte hain. NSE har trading din har share ka delivery data apni website par daalta hai (Security-wise Deliverable Positions).
+
+Toh daam ke saath volume bhi dekho, aur ye bhi ki kitne log saamaan ghar le gaye.
+
+💬 Aapne kabhi delivery dekhi hai? Haan ya na, comment karo.
+⏭️ Next episode: Moving Averages (SMA vs EMA)
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: NSE India. Video mein numbers sirf example hain. Educational content, not investment advice.
+
+#volumeanalysis #deliveryvolume #stockmarketindia #sharemarketbasics #stocksyntax

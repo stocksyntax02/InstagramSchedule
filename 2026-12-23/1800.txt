@@ -1,0 +1,23 @@
+Moving average kya hota hai? SMA vs EMA mein farak, bilkul aasaan bhasha mein 👇
+
+📌 Basic Stock Market · Episode 36
+
+📊 Moving average = pichhle kuch dinon ke daam ka ausat. Har din naya din judta hai, purana hatta hai.
+
+Example: 4 din daam ₹100, 5vein din ₹120.
+➗ SMA (simple) = paanchon din barabar. 520 ÷ 5 = ₹104.
+⚖️ EMA = naye din ko zyada wazan. 5 din ka EMA = lagbhag ₹107.
+
+🏫 Jaise school mein: saal ke sab test barabar gino, wo SMA. Haal ke test zyada gino, wo EMA.
+
+EMA jaldi mudta hai, par galat ishaare bhi zyada de sakta hai. SMA dheema, par shaant.
+
+🚗 Kam log jaante hain: average hamesha peeche chalta hai. Ye beeta kal batata hai, aane wala nahi. Yaani peeche wale sheeshe mein dekhkar gaadi chalana. Average ko raasta samjho, bhavishyavani nahi.
+
+💬 Aap SMA loge ya EMA? Comment karo.
+⏭️ Next episode: RSI aur MACD
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Numbers sirf example hain (EMA: 2/(5+1) wazan se). Educational content, not investment advice.
+
+#movingaverage #smavsema #stockmarketindia #sharemarketbasics #stocksyntax

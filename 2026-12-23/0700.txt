@@ -1,0 +1,22 @@
+Chart patterns kya hote hain? Head and shoulders, double top aur triangle, bilkul aasaan bhasha mein 👇
+
+📌 Basic Stock Market · Episode 34
+
+📈 Chart pattern = daam ki line se bani shapes. Jaise baadal dekhkar baarish ka andaaza.
+👤 Head and shoulders = daam upar, phir aur upar (sir), phir chhota uchhaal (doosra kandha). Yaani kharidne wale thak rahe hain.
+⛰️ Double top = daam do baar ek hi oonchai tak gaya, aur dono baar laut aaya.
+🔺 Triangle = upar-neeche ke jhoole chhote hote jaate hain, phir daam ek taraf bhaagta hai.
+
+Par shape dikhna kaafi nahi. Neeche wali line tootni chahiye:
+• Head and shoulders top (bull market): 100 mein 19 baar daam theek se gira hi nahi
+• Double top mein line tootne se pehle hi bech diya: lagbhag 100 mein 60 baar daam gira hi nahi
+
+Yaani baadal dikhe, baarish nahi hui. Chart pattern andaaza hai, guarantee nahi.
+
+💬 Aapne kaunsa shape dekha hai? Comment karo.
+⏭️ Next episode: Volume Analysis
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: Thomas Bulkowski, ThePatternSite (US ke shares ka data, India ka nahi). Charts sirf example hain. Educational content, not investment advice.
+
+#chartpatterns #headandshoulders #stockmarketindia #sharemarketbasics #stocksyntax
