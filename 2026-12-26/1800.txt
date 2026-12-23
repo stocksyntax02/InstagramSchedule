@@ -1,0 +1,21 @@
+Option Greeks kya hote hain? Delta, theta aur vega, baraf ke gole se samjho 👇
+
+📌 Basic Stock Market · Episode 45
+
+📈 Call option liya, Nifty upar bhi gaya, phir bhi paisa ghat gaya. Kaise?
+
+1️⃣ Delta: Nifty 1 point hila, toh option kitna hilega. Delta 0.5, toh aadha point.
+2️⃣ Theta: samay. Baraf ke gole jaisa, kuch mat karo phir bhi pighalta hai.
+3️⃣ Vega: hulchul. Bazaar mein hulchul badhi toh option mehnga, shaant hua toh sasta.
+
+🤫 Kam log jaante hain: expiry jitni paas, baraf utni tez pighalti hai. Nifty sahi disha mein gaya, par dheere, toh theta paisa kha sakta hai.
+
+✨ Disha sahi hona kaafi nahi, samay bhi sahi chahiye.
+
+💬 Aapko kya yaad rahega: delta, theta ya vega? Comment karo.
+⏭️ Next episode: Hedging aur F&O ke risk
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: Zerodha Varsity (option theory). Reel ke ₹100, ₹88, ₹95 sirf example hain. Educational content, not investment advice.
+
+#optiongreeks #optiontrading #stockmarketindia #sharemarketbasics #stocksyntax

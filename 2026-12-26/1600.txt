@@ -1,0 +1,23 @@
+Option trading kya hai? Call, put, premium aur expiry, ghar ke token se samjho 👇
+
+📌 Basic Stock Market · Episode 44
+
+🤔 Option kharidne wale ka ghaata, uske diye paise se zyada nahi hota. Phir bhi SEBI ki study kehti hai: FY 2025-26 mein individual traders ke F&O ghaate ka kareeb 92% option se aaya.
+
+🏠 Option = haq, majboori nahi. Jaise ghar ka token: mann badla, toh sirf token gaya. Yahi token premium hai.
+📗 Call = kharidne ka haq
+📕 Put = bechne ka haq
+📦 Lot = ek-ek nahi, poora packet. Nifty ka lot 65 ka.
+📅 Expiry = option ki aakhiri tareekh
+
+🤫 Kam log jaante hain: expiry tak daam wahan nahi pahuncha, toh poora premium zero. Aur option bechne wale ka ghaata bahut bada ho sakta hai.
+
+✨ Token chhota hai, par baar-baar doobta hai.
+
+💬 Call ya put, kya aasaan laga? Comment karo.
+⏭️ Next episode: Option Greeks
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: SEBI study (August 2026), NSE lot size (January 2026 se), Zerodha Varsity. Educational content, not investment advice.
+
+#optiontrading #calloption #stockmarketindia #sharemarketbasics #stocksyntax
