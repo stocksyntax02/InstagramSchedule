@@ -1,0 +1,23 @@
+RSI aur MACD kya hota hai? RSI indicator bilkul aasaan bhasha mein 👇
+
+📌 Basic Stock Market · Episode 37
+
+🏎️ RSI = share ka speedometer. 0 se 100 tak.
+🔴 70 ke upar: daam bahut tez bhaaga hai.
+🔵 30 ke neeche: daam bahut tez gira hai.
+
+📈 MACD = do average daam. Ek tez (12 din), ek dheema (26 din). Tez wala upar nikle, yaani daam mein taakat aa rahi hai.
+
+🚗 Kam log jaante hain: speed zyada hone ka matlab ye nahi ki gaadi rukegi. Tez chadhte share mein RSI kai din 70 ke upar reh sakta hai.
+
+⏰ Aur MACD purane daam se banta hai, isliye der se batata hai.
+
+Yaani dono meter hain, driver nahi. Sirf ek meter dekhkar faisla mat lo.
+
+💬 Aap RSI dekhte ho? Haan ya na, comment karo.
+⏭️ Next episode: Bollinger Bands aur Fibonacci
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: StockCharts ChartSchool (RSI, MACD). Chart aur 80 sirf example hain. Educational content, not investment advice.
+
+#rsiindicator #macd #stockmarketindia #sharemarketbasics #stocksyntax

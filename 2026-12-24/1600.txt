@@ -1,0 +1,22 @@
+Bollinger Bands aur Fibonacci retracement kya hai? Aasaan bhasha mein samjho 👇
+
+📌 Basic Stock Market · Episode 38
+
+🐇 Saal 1202 mein Fibonacci ne khargoshon ka ek sawaal likha. Usse nikle number: 1, 2, 3, 5, 8. Har number, pichhle do ka jod.
+
+📏 Fibonacci retracement: daam ₹100 se ₹200 gaya, phir lauta. Log 3 jagah dekhte hain: ₹162, ₹150, ₹138.
+(38.2%, 50% aur 61.8% wapsi. 50% asal Fibonacci number nahi hai, par log use bhi dekhte hain.)
+
+🛣️ Bollinger Bands: beech mein 20 din ka average daam, upar-neeche 2 line. Jaise sadak ke do kinaare. Daam shaant, sadak patli. Daam mein hulchul, sadak chaudi.
+
+🤫 Kam log jaante hain: kinaara chhoona, kharidne ya bechne ka ishaara nahi. Ye khud John Bollinger ka rule hai. Aur Fibonacci kitna kaam karta hai, is par studies ekmat nahi.
+
+🗺️ Yaani ye naksha hai, jyotish nahi.
+
+💬 Khargosh wali baat pata thi? Haan ya na, comment karo.
+⏭️ Next episode: Mutual fund aur SIP
+🔔 Share market basics aasaan Hindi mein: Follow Stock Syntax
+
+Source: bollingerbands.com (Bollinger Band Rules). ₹100, ₹200 sirf example hain. Educational content, not investment advice.
+
+#bollingerbands #fibonacciretracement #stockmarketindia #sharemarketbasics #stocksyntax
