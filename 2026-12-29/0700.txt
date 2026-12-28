@@ -1,21 +1,16 @@
-TCS aur Infosys ke share 2026 mein kyun gire? 👇
+Infosys ka profit badha ya ghata? Jawab: dono 👇
 
-31 December 2025 ko dono mein ₹1 lakh lagta, toh 27 November 2026 ko:
+July-September 2026, ek hi company, ek hi profit:
+🟢 Rupaye mein: ₹7,364 crore se ₹7,823 crore (+6.2%)
+🔴 Dollar mein: $839 million se $817 million (kareeb −2.6%)
 
-📉 TCS: kareeb ₹80,235 (−19.8%)
-📉 Infosys: kareeb ₹71,270 (−28.7%)
+Kyun? Infosys ki sirf 2.8% kamaai India se aati hai, aur ek saal mein dollar kareeb ₹88 se ₹96 ho gaya.
 
-Do badi wajah:
-1️⃣ Naye AI tools: 4 February 2026 ko dono ek din mein kareeb 7% gire. Logon ko laga ki client kam paisa denge.
-2️⃣ Guidance (company ka apna kamaai ka andaaza): October mein Infosys ne ise 1% se 2% kiya.
+Isliye result mein yeh number dekho: constant currency growth. Matlab dollar ke daam ka asar hata kar asli badhat. Infosys mein yeh 1.5% thi, jabki rupaye mein kamaai 10.7% badhi dikhti hai.
 
-Par July-September mein dono ka profit pichhle saal se badha, aur kareeb 10% kamaai ab AI ke kaam se hai.
+💬 TCS ke result mein constant currency growth kitni thi? Dhoondh kar comment karo.
+🔔 Follow karo: Stock Syntax
 
-📌 Yaad rakho: share ka daam aaj ke profit se bhi chalta hai aur aage ke andaaze se bhi.
+Source: Infosys results, 23 October 2026 (SEC filing), InfotechLead, Craytheon. Dollar ka average daam Infosys ki rupaye aur dollar wali kamaai se nikala gaya hai. Company ka naam sirf example hai. Educational content, not investment advice.
 
-💬 AI se in companies ka kaam badhega ya kam hoga?
-🔔 Aisi jaankari ke liye follow karo: Stock Syntax
-
-Source: NSE closing price (dividend shaamil nahi), TCS aur Infosys ke July-September 2026 results, Moneylife (4 Feb 2026). Profit rupaye mein. TCS ka profit ek baar wale kharche hata kar 7.6% badha. Infosys ka profit dollar mein 2.5% kam hua. Company ke naam sirf example hain. Educational content, not investment advice.
-
-#tcs #infosys #itstocks #stockmarketindia #stocksyntax
+#infosys #tcs #itstocks #stockmarketindia #stocksyntax

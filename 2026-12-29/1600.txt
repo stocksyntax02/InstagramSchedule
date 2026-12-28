@@ -1,21 +1,16 @@
-RBI ne repo rate badhaya: aapki home loan EMI par kya asar hoga? 👇
+Home loan ki pehli EMI mein kitna byaaj hota hai? Aur RBI ke 3 niyam jo kam log jaante hain 👇
 
-4 December 2026 ko repo rate 5.50% se 6.00% hua.
+₹50 lakh, 20 saal, 8% par EMI ₹41,822. Pehle mahine ₹33,333 byaaj, loan sirf ₹8,489 kam.
 
-Example: ₹50 lakh ka loan, 20 saal, byaaj 7.5% se 8%.
+1️⃣ Rate badle toh EMI badhani hai, loan ke saal, ya dono thoda thoda: chunne ka mauka aapko milna chahiye.
+2️⃣ Purana MCLR loan hai? Use repo rate wale loan mein badal sakte ho, naye loan wale rate par.
+3️⃣ Har 3 mahine mein hisaab: kitna byaaj gaya, kitni EMI baaki.
 
-1️⃣ EMI badhi: ₹40,280 se ₹41,822. Har mahine ₹1,542 zyada, 20 saal mein kareeb ₹3.7 lakh zyada.
-2️⃣ EMI wahi rahi: loan kareeb 2 saal lamba, kareeb ₹9.9 lakh zyada.
+📌 Dhyaan do: niyam 2 bank ke floating loan ke liye hai, jinhe bina charge pehle chukaya ja sakta hai. Housing finance company par yeh niyam alag hai. Bank thoda kaagazi ya kanooni kharcha le sakta hai.
 
-Apne bank se poochho:
-✅ Mera rate kab badlega?
-✅ EMI badhegi ya saal?
+💬 Aapke loan mein MCLR likha hai ya repo?
+🔔 Follow karo: Stock Syntax
 
-📌 Yaad rakho: EMI same hai, iska matlab kharcha same hai, aisa nahi hota.
-
-💬 Aapke bank ne kya badhaya, EMI ya saal?
-🔔 Aisi jaankari ke liye follow karo: Stock Syntax
-
-Source: RBI monetary policy, 4 December 2026. EMI hamara hisaab hai, maan kar ki poore 20 saal baaki hain aur byaaj 8% hi rahe. Aapke bank ka rate aur tareekh alag ho sakti hai. Fixed rate loan ki EMI abhi nahi badlegi. Educational content, not investment advice.
+Source: RBI circular RBI/2023-24/55 (18 August 2023), RBI Interest Rates on Advances Directions 2025 (para 41), RBI policy 4 December 2026. EMI hamara hisaab hai. Educational content, not investment advice.
 
 #homeloan #emi #reporate #rbi #stocksyntax
